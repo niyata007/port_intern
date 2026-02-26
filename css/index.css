@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree&family=Mitr&display=swap');
+:root{
+    --primary:#6E2C3A;
+    --primary-dark:#4A1C25;
+    --cream:#F5EDE3;
+    --light:#FAF7F2;
+    --text-dark:#2B2B2B;
+    --shadow:rgba(0,0,0,0.15);
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Mitr', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,var(--light),var(--cream));
+    color:var(--text-dark);
+}
+
+/* HERO */
+.heroooooooooo{
+    text-align:center;
+    padding:100px 20px 60px;
+}
+
+.hero h1{
+    font-size:52px;
+    color:var(--primary);
+    font-weight:700;
+}
+
+.small-text{
+    color:var(--primary-dark);
+    margin-bottom:20px;
+}
+
+/* CARD SECTION */
+.cards-section{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:320px;
+    box-shadow:0 10px 25px var(--shadow);
+    text-align:center;
+}
+
+.image-placeholder{
+    background:var(--cream);
+    height:160px;
+    border-radius:15px;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.image-placeholder img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:15px;  
+}
+
+/* SECTION */
+.timeline-section{
+    padding:80px 20px;
+    position:relative;
+}
+
+.period-title{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:50px;
+    color:#6E2C3A;
+    font-weight:600;
+}
+
+/* เส้นกลาง */
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+    width:4px;
+    height:100%;
+    background:var(--primary);
+    border-radius:10px;
+}
+
+/* ITEM */
+.timeline-item{
+    position:relative;
+    width:50%;
+    padding:20px 40px;
+    box-sizing:border-box;
+}
+
+.timeline-item.left{
+    left:0;
+    text-align:right;
+}
+
+.timeline-item.right{
+    left:50%;
+}
+
+/* กล่องเนื้อหา */
+.timeline-content{
+    position:relative;
+}
+
+/* ก้อนวันที่ */
+.date{
+    display:inline-block;
+    background:var(--primary);
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:600;
+    box-shadow:0 10px 25px var(--shadow);
+}
+
+/* รายละเอียด */
+.timeline-content h4{
+    margin-top:20px;
+    font-size:14px;
+    margin-left: 10px;
+    color:#444;
+}
+
+.timeline-content h5{
+    font-size:14px;
+    color:#444;
+    margin-top:-20px;
+}
+
+/* จุดบนเส้น */
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    top:30px;
+    width:18px;
+    height:18px;
+    background:white;
+    border:4px solid var(--primary);
+    border-radius:50%;
+    z-index:2;
+}
+
+/* ตำแหน่งจุด */
+.timeline-item.left::before{
+    right:-13px;
+}
+
+.timeline-item.right::before{
+    left:-13px;
+}
+
+/* hover effect */
+.timeline-item:hover .date{
+    transform:translateY(-5px);
+    transition:0.3s ease;
+}
+
+@media (max-width:768px){
+    .timeline::before{
+        left:20px;
+    }
+
+    .timeline-item{
+        width:100%;
+        padding-left:60px;
+        padding-right:20px;
+        text-align:left;
+    }
+
+    .timeline-item.left,
+    .timeline-item.right{
+        left:0;
+    }
+
+    .timeline-item::before{
+        left:11px;
+    }
+}
+
+
+/* MINI CARDS */
+.mini-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:10px;
+}
+
+.mini-card{
+    background:white;
+    width:220px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px var(--shadow);
+    text-align:center;
+}
+
+.mini-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:15px;  
+    margin-bottom:15px;
+}
+
+/* DIVIDER */
+.divider{
+    width:550px;
+    margin:100px auto;
+    text-align:center;
+    font-weight:520;
+    background:var(--primary);
+    color:white;
+    padding:15px;
+    border-radius:50px;
+    font-size:22px;
+    box-shadow:0 10px 25px var(--shadow);
+}
+
+/* COMPANY */
+.company{
+    background:white;
+    max-width:1000px;
+    margin:80px auto;          /* จัดกลาง */
+    padding:60px 80px;         /* ระยะด้านใน */
+    border-radius:20px;
+    box-shadow:0 10px 25px var(--shadow);
+    text-align:center;
+    margin-top:-70px;
+}
+
+.company h2{
+    color:var(--primary);
+    margin:40px 0 20px;
+}
+
+.company p{
+    margin:0 auto 20px;
+    line-height:1.8;
+    max-width:900px; 
+}
+
+.map-placeholder{
+    margin-top:40px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px var(--shadow);
+}
+
+.map-placeholder iframe{
+    width:100%;
+    height:350px;
+    border:0;
+    display:block;
+}
+
+.profile-wrap{
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  color: #6E2C3A;
+}
+
+/* LEFT SIDE */
+
+.left-side{
+  width: 60%;
+}
+
+.top-info{
+  display: flex;
+  gap: 20px;
+}
+
+.avatar{
+  width: 120px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: url("../img/card.jpg") center/cover;
+  border: 5px solid #6E2C3A;
+}
+
+.fname{
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.lname{
+  text-align: right;
+}
+
+.university{
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.cs{
+  background: #6E2C3A;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.quote{
+  margin-top: 20px;
+  padding: 6px 0;
+  text-align: center;
+  font-weight: bold;
+  border-top: 2px solid #6E2C3A;
+  border-bottom: 2px solid #6E2C3A;
+  font-size: 16px;
+}
+
+.cm{
+  border: 2px solid #6E2C3A;
+  padding: 5px 12px;
+  margin: 15px 2px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+
+/* RIGHT CARD */
+
+.right-card{
+  width: 40%;
+  background: #6E2C3A;
+  padding: 15px;
+  border-radius: 12px;
+  color: white;
+}
+
+.card-img{
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 8px;
+  background: url("../img/profile.jpg") center/cover;
+}
+
+.card-actions{
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+
+.ig-name{
+  font-family: 'Mitr', sans-serif;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+.caption{
+  font-size: 0.75rem;
+  color: #e9e6e6;
+}

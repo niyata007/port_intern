@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>การฝึกงาน</title>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree&family=Mitr&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/internship.css">
+<link rel="stylesheet" href="css/intern.css">
+<link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            Niyata | Web Developer
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="internship.html" class="active">การฝึกงาน</a>
+            <a href="experience.html">สิ่งที่ได้รับ</a>
+        </nav>
+    </div>
+</header>
+
+<section class="timeline">
+    <div class="work-wrapper">
+
+        <div class="menu">
+            <button onclick="showContent('wp')" class="active-btn">WordPress</button>
+            <div class="sub-menu">
+                <a href="#AYW" onclick="showContent('wp')">> AYW CORPORATION</a>
+                <a href="#PORTFOLIO" onclick="showContent('wp')">> PORTFOLIO</a>
+                <a href="#NEWS" onclick="showContent('wp')">> SPORT NEWS</a>
+            </div>
+            <button onclick="showContent('line')">LINE OA</button>
+        </div>
+
+        <div class="content-box" id="content-area"></div>
+
+    </div>
+</section>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+<script src="js/internship.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree&family=Mitr&display=swap');
+:root{
+    --primary:#6E2C3A;
+    --primary-dark:#4A1C25;
+    --cream:#F5EDE3;
+    --light:#FAF7F2;
+    --text-dark:#2B2B2B;
+    --shadow:rgba(0,0,0,0.15);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Mitr', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,var(--light),var(--cream));
+    color:var(--text-dark);
+    font-family: 'Mitr', sans-serif;
+}
+
+/* HEADER */
+.main-header{
+    position: sticky;
+    top: 30px;
+    z-index: 999;
+    display: flex;              /* สำคัญ */
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;             /* จัดให้อยู่กลาง */
+}
+
+.header-container{
+    background:#f8f6f3;
+    border-radius:18px;
+    padding:18px 50px;
+    display:flex;
+    width: 100%;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 10px 30px var(--shadow);
+}
+
+/* LOGO */
+.logo{
+    color:#6E2C3A;
+    font-weight:600;
+    font-size: 20px;
+}
+
+.logo img{
+    height:50px;
+    border-radius: 100%;
+}
+
+/* NAV */
+.nav-menu{
+    display:flex;
+    gap:40px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:var(--primary-dark);
+    font-weight:500;
+    font-size:16px;
+    position:relative;
+    padding-bottom:6px;
+    transition:0.3s ease;
+}
+
+.nav-menu a:hover{
+    color:var(--primary);
+}
+
+/* เส้นใต้เมนู active */
+.nav-menu a.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:3px;
+    background:#4A1C25;
+    border-radius:2px;
+}
