@@ -87,3 +87,40 @@ body{
     background:#4A1C25;
     border-radius:2px;
 }
+
+/* ============================= */
+/* Tablet */
+/* ============================= */
+@media (max-width: 1024px) {
+    .header-container {
+        padding: 15px 30px;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+        margin-left: 15px;
+    }
+}
+
+/* ============================= */
+/* Mobile */
+/* ============================= */
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-menu a {
+        margin: 5px 0;
+        font-size: 14px;
+    }
+}

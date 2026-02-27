@@ -7,4 +7,7 @@ cards.forEach(card=>{
     card.addEventListener('mouseleave',()=>{
         card.style.boxShadow = "";
     });
+    card.addEventListener('click',()=>{
+        card.classList.toggle('active-card');
+    });
 });

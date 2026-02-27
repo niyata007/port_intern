@@ -381,3 +381,41 @@ body{
   font-size: 0.75rem;
   color: #e9e6e6;
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+.active-card {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}

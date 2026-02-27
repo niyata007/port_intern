@@ -67,3 +67,27 @@ body{
     max-width:600px;
     margin:auto;
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .slider {
+        height: 400px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .gallery h1 {
+        font-size: 22px;
+    }
+
+    .slider {
+        height: 250px;
+    }
+
+    .slide {
+        background-size: cover;
+        background-position: center;
+    }
+}
